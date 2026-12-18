@@ -1,4 +1,4 @@
-# Free Nano Banana 3 & Nano Banana Pro: AI image generator online, no card
+# 🍌 FREE Nano Banana 3 & Nano Banana Pro — no card, no API key, and UNLIMITED on a plan
 
 Use **Nano Banana 3** (Google, December 2026) and **Nano Banana Pro** in your browser, for free to start: no Google Cloud account, no API key, no credit card.
 
@@ -60,6 +60,20 @@ YouTube thumbnail: a surprised man pointing at a giant glowing smartphone, brigh
 ```
 
 More: [nano-banana-3-guide](https://github.com/ViralioAI/nano-banana-3-guide) · [ai-image-generator](https://github.com/ViralioAI/ai-image-generator)
+
+## Free, and unlimited on a plan
+
+Start free: 10 credits on signup and a free daily bonus (12 credits a week), no card. On a plan, some models stop costing credits at all, so you generate as much as you want on them (in a queue when it's busy; you can switch Unlimited off to use credits and skip the queue):
+
+| Plan | Price | Unlimited, at no credit cost |
+|---|---|---|
+| Free | €0 | 10 credits + daily bonus |
+| Starter | €10 / month | 150 credits (no unlimited models) |
+| **Creator PRO** | **€25 / month** (€20 billed yearly) | FLUX Schnell, Stable Diffusion 1.5 / DreamShaper, Nano Banana 2 Lite + 500 credits |
+| **Studio** | **€50 / month** (€38 billed yearly) | All of the above + Nano Banana 2.1 (1K and 2K), video upscaling to 1080p and 4K, transcription, prompt from a photo, photo upscaling 2K/4K + 1,200 credits |
+| **Ultra** | €119 / month (€94 billed yearly) | All of the above + **Nano Banana 3** (1K and 2K) and **Veo 3.1 Lite** video with sound + 3,000 credits |
+
+So from €25 a month you already have image models you never pay for again, and the credits go only to the premium models. Full table: [pricing](https://viralio.ro/en/pricing?utm_source=github&utm_medium=repo&utm_campaign=free-nano-banana).
 
 ## FAQ
 
